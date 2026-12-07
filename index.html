@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Libidost | Virtual Social Lounge</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h2>libidost.</h2>
+        <span>Virtual Social Experience</span>
+    </header>
+
+    <main>
+        <section id="welcome">
+            <p class="tagline">A different identity. A new experience.</p>
+
+            <h1>Meet without labels.</h1>
+
+            <p>
+                Explore virtual spaces, discover new connections,
+                and express yourself without creating an account.
+            </p>
+
+            <div class="avatar-selection">
+                <h3>Choose your avatar</h3>
+
+                <button class="avatar selected" data-avatar="🦊">🦊</button>
+                <button class="avatar" data-avatar="🐱">🐱</button>
+                <button class="avatar" data-avatar="🐼">🐼</button>
+                <button class="avatar" data-avatar="🐸">🐸</button>
+            </div>
+
+            <button id="enter-button" class="primary">
+                Enter the Lounge
+            </button>
+
+            <p class="notice">
+                Prototype — simulated interactions only.
+            </p>
+        </section>
+
+        <section id="lounge" hidden>
+            <div class="room-header">
+                <h2>Virtual Lounge</h2>
+                <p id="identity"></p>
+            </div>
+
+            <div id="room">
+                <div class="table table-one">☕</div>
+                <div class="table table-two">🍸</div>
+
+                <div class="guest guest-one">
+                    🐻
+                    <small>MoonBear</small>
+                </div>
+
+                <div class="guest guest-two">
+                    🐰
+                    <small>VelvetRabbit</small>
+                </div>
+
+                <div id="player">🦊</div>
+            </div>
+
+            <p>Use arrow keys to move your avatar.</p>
+
+            <div class="actions">
+                <button id="gift-button">🍸 Send Virtual Drink</button>
+                <button id="exit-button">Leave Lounge</button>
+            </div>
+
+            <p id="activity" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        Libidost — Early Development Prototype
+    </footer>
+
+</body>
+</html>
