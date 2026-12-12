@@ -1,55 +1,72 @@
-# Libidost - Product Features
+Libidost - Planned Product Features
 
-## 1. Anonymous Identity
+1. Anonymous Identity
 
-- Automatically generated usernames
-- No sign-up or login required
-- New temporary identity for each session
-- Customizable avatars
+* Automatically generated fictional usernames
+* No sign-up or login required
+* Temporary session identities
+* Customizable pixel-art avatars
 
-## 2. Virtual Social Spaces
+2. Virtual Social Spaces
 
-- Interactive 2D environments
-- Virtual cafes, lounges, and social rooms
-- Avatar movement and navigation
-- Interactive objects and seating areas
-- Room selection and exploration
+* Interactive 2D environments
+* Virtual cafes, lounges, and social rooms
+* Real-time multiplayer avatar movement
+* Room selection and exploration
+* Interactive objects and seating areas
 
-## 3. Social Interaction
+3. Social Interaction
 
-- Real-time conversations
-- Public and private virtual spaces
-- Avatar gestures and reactions
-- Interactive group activities
-- Virtual events and mini-games
+* Real-time conversations
+* Anonymous discussions
+* Random questions and conversation topics
+* Opinion sharing
+* Arguments and counterarguments
+* Simulated group activities
 
-## 4. Virtual Economy (Future)
+4. Polls and Decision-Making
 
-- Virtual drinks and gifts
-- Optional avatar accessories
-- Premium cosmetic items
-- Virtual event experiences
+* Community polls
+* Product comparisons
+* A/B preference selections
+* Initial and final preference tracking
+* Preference changes during conversations
+* Decision-history reconstruction
+* Group consensus tracking
 
-## 5. Privacy and Safety
+5. Multiplayer Reliability
 
-- Account-free access
-- Temporary session identities
-- No permanent user profiles
-- Planned reporting and blocking mechanisms
-- Planned content moderation
+* Authoritative server synchronization
+* Client-side prediction
+* Interpolation and state reconciliation
+* Reconnection handling
+* Duplicate-event prevention
 
-## 6. Initial Prototype Scope
+6. Event History and Replay
 
-- Landing page
-- Random username generation
-- Basic avatar selection
-- Interactive 2D room
-- Avatar movement
-- Simulated participants and interactions
+* Append-only interaction history
+* Deterministic room replay
+* Avatar movement reconstruction
+* Conversation and voting timelines
+* Recovery of acknowledged events after server interruption
 
-The initial prototype will use synthetic data and
-simulated interactions without real user data.
+7. Interaction Analytics
 
-Live social features and monetization are planned
-for future development, subject to applicable
-privacy, safety, and program requirements.
+* Participation statistics
+* Voting distributions
+* Preference transition statistics
+* Discussion activity
+* Group consensus metrics
+* JSON and JSONL analytics exports
+
+8. Synthetic User Simulation
+
+* Fictional user identities
+* Seeded rule-based behavior
+* Simulated conversations and preference changes
+* Concurrent user testing
+* Network delay and message-loss simulation
+
+Development Status
+
+These features represent planned development. The existing repository contains an initial browser-based prototype. All evaluation activities will use fictional users and synthetic interactions in a local environment.
