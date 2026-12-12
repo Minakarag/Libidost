@@ -1,54 +1,67 @@
-# Libidost - Development Roadmap
+Libidost - Development Roadmap
 
-## Phase 1 - Project Foundation
+Session 1 - Deterministic Simulation Core
 
-- [ ] Initialize project structure
-- [ ] Define system architecture
-- [ ] Design landing page
-- [ ] Implement random username generation
-- [ ] Create basic avatar system
+* [ ]	Define system architecture and event schemas
+* [ ]	Implement deterministic simulation core
+* [ ]	Implement seeded random number generation
+* [ ]	Build custom append-only event log
+* [ ]	Implement durable event persistence
 
-## Phase 2 - Interactive Prototype
+Session 2 - Multiplayer Server
 
-- [ ] Build interactive 2D environments
-- [ ] Implement avatar movement
-- [ ] Design virtual cafes and lounges
-- [ ] Add interactive furniture and objects
-- [ ] Simulate social interactions
+* [ ]	Implement authoritative 20 Hz tick server
+* [ ]	Define WebSocket communication protocol
+* [ ]	Implement shared room state
+* [ ]	Implement spatial interest management
+* [ ]	Implement delta snapshots
+* [ ]	Validate client inputs and sequence numbers
 
-## Phase 3 - Experience Development
+Session 3 - Interactive Pixel-Art Environment
 
-- [ ] Improve avatar customization
-- [ ] Develop room navigation
-- [ ] Implement temporary session management
-- [ ] Add avatar gestures and reactions
-- [ ] Develop simulated group activities
-- [ ] Improve responsive design
+* [ ]	Build HTML5 Canvas renderer
+* [ ]	Implement anonymous avatar identities
+* [ ]	Design interactive 2D social rooms
+* [ ]	Implement avatar movement
+* [ ]	Implement client-side prediction
+* [ ]	Implement interpolation and state reconciliation
 
-## Phase 4 - Testing and Optimization
+Session 4 - Network Simulation and Reliability
 
-- [ ] Test core functionality
-- [ ] Improve performance
-- [ ] Conduct usability testing with simulated scenarios
-- [ ] Fix bugs and improve accessibility
+* [ ]	Build configurable network fault simulator
+* [ ]	Simulate delayed and dropped messages
+* [ ]	Implement seeded rule-based bots
+* [ ]	Test 100 concurrent simulated users
+* [ ]	Implement disconnection and reconnection handling
+* [ ]	Test state convergence
 
-## Phase 5 - Future Expansion
+Session 5 - Social Interaction and Deterministic Replay
 
-- [ ] Real-time multiplayer environments
-- [ ] Anonymous conversations
-- [ ] Virtual events and mini-games
-- [ ] Reporting and moderation systems
-- [ ] Virtual drinks and gifts
-- [ ] Optional premium features
-- [ ] Public deployment
+* [ ]	Implement real-time discussions
+* [ ]	Implement polls and product comparisons
+* [ ]	Track initial preferences and preference changes
+* [ ]	Reconstruct decision histories
+* [ ]	Implement idempotent vote processing
+* [ ]	Build deterministic replay verification
+* [ ]	Test crash recovery and event durability
 
-## Development Guidelines
+Session 6 - Analytics, Export, and System Hardening
 
-The initial prototype will use synthetic data
-and simulated interactions.
+* [ ]	Implement interaction analytics
+* [ ]	Calculate preference transition statistics
+* [ ]	Calculate group consensus metrics
+* [ ]	Implement JSON and JSONL analytics exports
+* [ ]	Validate analytics accuracy
+* [ ]	Run load and reliability tests
+* [ ]	Optimize system performance
+* [ ]	Finalize technical documentation
 
-Live user interactions, personal data processing,
-and payment integration will remain outside the
-initial prototype scope and require a separate
-eligibility, privacy, and safety review.
+Development Constraints
 
+* Local execution only
+* Fictional users and synthetic data
+* Rule-based simulations
+* No AI/ML components
+* No real personal data
+* No external production systems
+* No production deployment during the evaluation
